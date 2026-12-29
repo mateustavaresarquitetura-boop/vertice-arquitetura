@@ -1,0 +1,136 @@
+/* Identidade oficial 06A — Vértice | 28/12/2026.
+   Matrizes oficiais sem filtros, recomposição ou alteração cromática.
+   Camada final sobre os estilos existentes; não modifica o conteúdo. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap");
+
+:root {
+  --vr-blue:#0A6FB3; --vr-graphite:#2B2F33; --vr-gold:#B28A3E;
+  --vr-mist:#E9ECEF; --vr-white:#FFFFFF; --vr-night:#172C3B;
+  --vr-sand:#F5E9D9; --vr-green:#315F52; --vr-coral:#F36F43;
+  --vr-body:Inter,"Segoe UI",Arial,sans-serif;
+  --vr-display:Montserrat,"Segoe UI",Arial,sans-serif;
+  --blue:var(--vr-blue); --ink:var(--vr-graphite); --gold:var(--vr-gold);
+  --pv-blue:var(--vr-blue); --pv-graphite:var(--vr-graphite); --pv-gold:var(--vr-gold);
+  --pv-deep:var(--vr-night); --pv-deep2:var(--vr-night);
+  --vt-blue:var(--vr-blue); --vt-graphite:var(--vr-graphite); --vt-gold:var(--vr-gold);
+  --vt-deep:var(--vr-night); --vt-deep-soft:var(--vr-night);
+  --vi-blue:var(--vr-blue); --vi-ink:var(--vr-graphite); --vi-gold:var(--vr-gold);
+  --vi-deep:var(--vr-night); --vi-deep-2:var(--vr-night);
+  --pr-blue:var(--vr-blue); --pr-ink:var(--vr-graphite);
+  --pr-deep:var(--vr-night); --pr-deep-2:var(--vr-night);
+  --font-ui:var(--vr-body); --font-display:var(--vr-display);
+}
+
+html body, html body button, html body input, html body textarea, html body select {
+  font-family:var(--vr-body);
+}
+html body h1, html body h2, html body h3, html body h4,
+html body:not(.premium-home) main>.hero h1,
+html body:not(.premium-home) .section h2,
+html body:not(.premium-home) .category-card h2,
+html body:not(.premium-home) .item h3 {
+  font-family:var(--vr-display)!important; font-weight:700!important;
+  letter-spacing:-.022em!important;
+}
+html body .pv-hero h1 {font-size:clamp(39px,4.2vw,64px);line-height:1.13}
+html body:not(.premium-home) main>.hero h1 {
+  font-size:clamp(39px,4.5vw,66px)!important;line-height:1.12;
+}
+html body .pv-hero h1 em, html body .hero h1 em {font-weight:700}
+html body.legacy-home-06a h1 {overflow-wrap:anywhere}
+html body .pv-section-head h2,html body .pv-process h2,html body .pv-about h2,
+html body .pv-health h2,html body .pv-final-cta h2 {line-height:1.15}
+
+html body header[data-brand-surface="dark"],
+html body:not(.premium-home)>header[data-brand-surface="dark"],
+html body footer[data-brand-surface="dark"],
+html body:not(.premium-home) footer[data-brand-surface="dark"] {
+  background:var(--vr-night)!important;color:var(--vr-white)!important;
+}
+html body header[data-brand-surface="light"],
+html body:not(.premium-home)>header[data-brand-surface="light"] {
+  background:var(--vr-white)!important;color:var(--vr-graphite)!important;
+}
+html body header[data-brand-surface="light"] .nav a {
+  color:var(--vr-graphite)!important
+}
+html body header[data-brand-surface="dark"] .nav a,
+html body header[data-brand-surface="dark"] .pv-nav a {
+  color:var(--vr-white)!important
+}
+html body header[data-brand-surface="dark"] .header-cta,
+html body header[data-brand-surface="dark"] .pv-header-cta {
+  color:var(--vr-white)!important;border-color:var(--vr-gold)!important
+}
+
+/* Respiro de 10% da altura do símbolo; largura visível >=300px (horizontal)
+   ou >=140px (compacta). As matrizes SVG mantêm suas proporções. */
+html body .logo-06a {
+  display:block;box-sizing:border-box;width:max-content;max-width:100%;
+  padding:10px;flex:none;line-height:0;
+}
+html body .logo-06a img.logo-06a-img {
+  display:block!important;width:312px!important;max-width:100%!important;
+  height:auto!important;aspect-ratio:auto!important;object-fit:contain;
+  margin:0!important;padding:0!important;border:0!important;border-radius:0!important;
+  filter:none!important;transform:none!important;box-shadow:none!important;
+  background:transparent!important;opacity:1!important;
+}
+html body header[data-brand-surface] {
+  display:flex;align-items:center;justify-content:space-between;gap:22px;
+  height:auto;min-height:104px;padding-block:4px;
+}
+html body.premium-home>.pv-header {
+  position:relative;inset:auto;display:grid;
+  grid-template-columns:max-content minmax(0,1fr) max-content;gap:18px;
+}
+html body.premium-home .pv-hero {padding-top:58px}
+html body.legacy-home-06a>.header {position:relative;inset:auto}
+html body.legacy-home-06a .hero-grid {padding-top:72px}
+html body header[data-brand-surface] .nav,
+html body header[data-brand-surface] .pv-nav {gap:clamp(12px,1.6vw,24px)}
+html body header[data-brand-surface] .nav a,
+html body header[data-brand-surface] .pv-nav a {white-space:nowrap;font-size:12px!important}
+html body header[data-brand-surface] .header-cta,
+html body header[data-brand-surface] .pv-header-cta {white-space:nowrap}
+
+html body .pv-footer .pv-footer-grid {grid-template-columns:minmax(332px,1.2fr) repeat(3,minmax(0,.75fr));gap:35px}
+html body .footer .footer-grid,html body .contact .contact-grid {grid-template-columns:minmax(332px,1.2fr) repeat(2,minmax(0,.8fr));gap:40px}
+html body footer[data-brand-surface] a, html body footer[data-brand-surface] span {overflow-wrap:anywhere}
+html body footer[data-brand-surface] .logo-06a {margin:0 0 14px}
+
+@media(max-width:1199px) {
+  html body.premium-home>.pv-header {grid-template-columns:1fr auto auto}
+  html body header[data-brand-surface] .nav,html body header[data-brand-surface] .pv-nav {display:none!important}
+  html body header[data-brand-surface] details.menu,html body header[data-brand-surface] details.pv-menu {display:block!important;position:relative;flex:none}
+  html body header[data-brand-surface] details summary {display:flex!important;flex-direction:column;gap:6px;list-style:none;cursor:pointer;padding:10px}
+  html body header[data-brand-surface] details summary::-webkit-details-marker {display:none}
+  html body header[data-brand-surface] details summary i, html body header[data-brand-surface] details summary span {display:block;width:26px;height:2px;background:currentColor!important}
+  html body header[data-brand-surface] details nav {
+    position:absolute!important;right:0!important;top:100%!important;display:flex;flex-direction:column;
+    width:min(260px,calc(100vw - 40px));min-width:0!important;
+    padding:10px;border:1px solid var(--vr-gold);background:var(--vr-night)!important;
+    color:var(--vr-white)!important;box-shadow:0 12px 30px #0003;z-index:120
+  }
+  html body header[data-brand-surface] details:not([open]) nav {display:none!important}
+  html body header[data-brand-surface] details nav a {display:block;padding:12px 10px;font-size:14px!important;color:var(--vr-white)!important}
+  html body header[data-brand-surface="light"] details nav {background:var(--vr-white)!important}
+  html body header[data-brand-surface="light"] details nav a {color:var(--vr-graphite)!important}
+  html body .pv-footer .pv-footer-grid,html body .footer .footer-grid,html body .contact .contact-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+  html body .pv-footer .pv-footer-brand,html body .footer .footer-grid>div:first-child,html body .contact .contact-brand {grid-column:1/-1}
+}
+
+@media(max-width:720px) {
+  html body header[data-brand-surface] {gap:8px;padding-inline:14px}
+  html body header[data-brand-surface] .header-cta,html body header[data-brand-surface] .pv-header-cta {display:none!important}
+  html body.premium-home>.pv-header {grid-template-columns:1fr auto}
+  html body.premium-home .pv-hero {padding-top:44px}
+  html body .pv-footer .pv-footer-grid,html body .footer .footer-grid,html body .contact .contact-grid {grid-template-columns:minmax(0,1fr);gap:30px}
+}
+@media(max-width:420px) {
+  html body header[data-brand-surface] .logo-06a img.logo-06a-img {width:144px!important}
+  html body header[data-brand-surface] {position:relative!important;min-height:166px}
+}
+@media(max-width:360px) {
+  html body footer[data-brand-surface] .logo-06a img.logo-06a-img {width:144px!important}
+}

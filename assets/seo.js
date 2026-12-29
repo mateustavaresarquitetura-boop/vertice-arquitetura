@@ -22,35 +22,35 @@
       title: "Avaliações de Imóveis e Perícias em Ipatinga | Vértice",
       description: "Avaliações imobiliárias, perícias, vistorias, inspeções, laudos e pareceres técnicos em Ipatinga e região, com método e responsabilidade profissional.",
       canonical: `${baseUrl}/avaliacoes-pericias.html`,
-      image: `${baseUrl}/assets/logo-vertice-colorida-transparente.png`,
+      image: `${baseUrl}/assets/brand-06a/horizontal-positivo.png`,
       type: "website"
     },
     "sobre.html": {
       title: "Mateus Tavares | Arquiteto e Urbanista em Ipatinga",
       description: "Conheça Mateus Tavares, arquiteto e urbanista, CAU A302785-6, com atuação em arquitetura para saúde, projetos, avaliações e perícias.",
       canonical: `${baseUrl}/sobre.html`,
-      image: `${baseUrl}/assets/logo-vertice-colorida-transparente.png`,
+      image: `${baseUrl}/assets/brand-06a/horizontal-positivo.png`,
       type: "profile"
     },
     "contato.html": {
       title: "Contato | Vértice Arquitetura e Avaliações",
       description: "Fale com a Vértice Arquitetura e Avaliações para solicitar atendimento, apresentar seu projeto ou pedir uma proposta em Ipatinga e região.",
       canonical: `${baseUrl}/contato.html`,
-      image: `${baseUrl}/assets/logo-vertice-colorida-transparente.png`,
+      image: `${baseUrl}/assets/brand-06a/horizontal-positivo.png`,
       type: "website"
     },
     "vertice-saude.html": {
       title: "Vértice Saúde | Plataforma para Projetos de Saúde",
       description: "Plataforma para gestão de projetos de saúde, Checklist EAS, consultor técnico, biblioteca normativa, conferências e uso offline. Versões Gratuita e Pro.",
       canonical: `${baseUrl}/vertice-saude.html`,
-      image: `${baseUrl}/assets/logo-vertice-colorida-transparente.png`,
+      image: `${baseUrl}/assets/brand-06a/horizontal-positivo.png`,
       type: "website"
     },
     "biblioteca-normativa.html": {
       title: "Biblioteca Normativa | Vértice Arquitetura e Avaliações",
       description: "Referências oficiais e institucionais para projetos de saúde, acessibilidade, incêndio, resíduos, urbanismo, avaliações, perícias e exercício profissional.",
       canonical: `${baseUrl}/biblioteca-normativa.html`,
-      image: `${baseUrl}/assets/logo-vertice-colorida-transparente.png`,
+      image: `${baseUrl}/assets/brand-06a/horizontal-positivo.png`,
       type: "website"
     }
   };
@@ -131,7 +131,7 @@
     alternateName: "Vértice Arquitetura",
     legalName: "Vértice Arquitetura e Avaliações",
     url: `${baseUrl}/`,
-    logo: `${baseUrl}/assets/logo-vertice-colorida-transparente.png`,
+    logo: `${baseUrl}/assets/brand-06a/horizontal-positivo.png`,
     image: `${baseUrl}/assets/gf-clinica-fachada.webp`,
     description: "Escritório de arquitetura com atuação em projetos para saúde, estabelecimentos de interesse à saúde, projetos comerciais e residenciais, avaliações imobiliárias e perícias.",
     telephone: "+55 31 97534-4356",
