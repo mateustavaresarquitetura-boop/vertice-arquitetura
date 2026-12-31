@@ -1,18 +1,20 @@
 (() => {
   const baseUrl = "https://mateustavaresarquitetura-boop.github.io/vertice-arquitetura";
   const fileName = window.location.pathname.split("/").filter(Boolean).pop() || "index.html";
-  const pageKey = fileName === "vertice-arquitetura" ? "index.html" : fileName;
+  // Pages serves extensionless URLs; GitHub Pages keeps .html. Both share the source.
+  const pageKey = ["vertice-arquitetura", "site", "index"].includes(fileName) ? "index.html" : (fileName.endsWith(".html") ? fileName : fileName + ".html");
+  const siteRoot = new URL("../", document.currentScript?.src || new URL("assets/seo.js", document.baseURI));
 
   const pages = {
     "index.html": {
-      title: "Vértice Arquitetura e Avaliações | Projetos em Ipatinga",
+      title: "Vértice — Soluções Técnicas Integradas | Projetos em Ipatinga",
       description: "Projetos arquitetônicos para saúde, clínicas, consultórios, espaços comerciais e residenciais, avaliações e perícias em Ipatinga e no Vale do Aço.",
       canonical: `${baseUrl}/`,
       image: `${baseUrl}/assets/gf-clinica-fachada.webp`,
       type: "website"
     },
     "projetos-arquitetonicos.html": {
-      title: "Projetos Arquitetônicos em Ipatinga | Vértice Arquitetura",
+      title: "Projetos Arquitetônicos em Ipatinga | Vértice",
       description: "Projetos para clínicas, consultórios, farmácias, comércios, residências e interiores, com funcionalidade, conformidade e acompanhamento técnico.",
       canonical: `${baseUrl}/projetos-arquitetonicos.html`,
       image: `${baseUrl}/assets/gf-clinica-fachada.webp`,
@@ -33,8 +35,8 @@
       type: "profile"
     },
     "contato.html": {
-      title: "Contato | Vértice Arquitetura e Avaliações",
-      description: "Fale com a Vértice Arquitetura e Avaliações para solicitar atendimento, apresentar seu projeto ou pedir uma proposta em Ipatinga e região.",
+      title: "Contato | Vértice — Soluções Técnicas Integradas",
+      description: "Fale com a Vértice — Soluções Técnicas Integradas para solicitar atendimento, apresentar seu projeto ou pedir uma proposta em Ipatinga e região.",
       canonical: `${baseUrl}/contato.html`,
       image: `${baseUrl}/assets/brand-06a/horizontal-positivo.png`,
       type: "website"
@@ -47,7 +49,7 @@
       type: "website"
     },
     "biblioteca-normativa.html": {
-      title: "Biblioteca Normativa | Vértice Arquitetura e Avaliações",
+      title: "Biblioteca Normativa | Vértice — Soluções Técnicas Integradas",
       description: "Referências oficiais e institucionais para projetos de saúde, acessibilidade, incêndio, resíduos, urbanismo, avaliações, perícias e exercício profissional.",
       canonical: `${baseUrl}/biblioteca-normativa.html`,
       image: `${baseUrl}/assets/brand-06a/horizontal-positivo.png`,
@@ -62,7 +64,7 @@
       if(nav.querySelector('a[href="biblioteca-normativa.html"]')) return;
 
       const link = document.createElement("a");
-      link.href = "biblioteca-normativa.html";
+      link.href = new URL("biblioteca-normativa.html", siteRoot).href;
       link.textContent = nav.closest(".menu") ? "Biblioteca Normativa" : "Biblioteca";
       if(pageKey === "biblioteca-normativa.html") link.setAttribute("aria-current", "page");
 
@@ -110,12 +112,12 @@
 
   setMeta('meta[property="og:locale"]', { property: "og:locale", content: "pt_BR" });
   setMeta('meta[property="og:type"]', { property: "og:type", content: page.type });
-  setMeta('meta[property="og:site_name"]', { property: "og:site_name", content: "Vértice Arquitetura e Avaliações" });
+  setMeta('meta[property="og:site_name"]', { property: "og:site_name", content: "Vértice — Soluções Técnicas Integradas" });
   setMeta('meta[property="og:title"]', { property: "og:title", content: page.title });
   setMeta('meta[property="og:description"]', { property: "og:description", content: page.description });
   setMeta('meta[property="og:url"]', { property: "og:url", content: page.canonical });
   setMeta('meta[property="og:image"]', { property: "og:image", content: page.image });
-  setMeta('meta[property="og:image:alt"]', { property: "og:image:alt", content: "Vértice Arquitetura e Avaliações" });
+  setMeta('meta[property="og:image:alt"]', { property: "og:image:alt", content: "Vértice — Soluções Técnicas Integradas" });
 
   setMeta('meta[name="twitter:card"]', { name: "twitter:card", content: "summary_large_image" });
   setMeta('meta[name="twitter:title"]', { name: "twitter:title", content: page.title });
@@ -127,7 +129,7 @@
   const business = {
     "@type": ["ProfessionalService", "LocalBusiness"],
     "@id": `${baseUrl}/#empresa`,
-    name: "Vértice Arquitetura e Avaliações",
+    name: "Vértice — Soluções Técnicas Integradas",
     alternateName: "Vértice Arquitetura",
     legalName: "Vértice Arquitetura e Avaliações",
     url: `${baseUrl}/`,
@@ -200,7 +202,7 @@
     "@type": "WebSite",
     "@id": `${baseUrl}/#website`,
     url: `${baseUrl}/`,
-    name: "Vértice Arquitetura e Avaliações",
+    name: "Vértice — Soluções Técnicas Integradas",
     inLanguage: "pt-BR",
     publisher: { "@id": `${baseUrl}/#empresa` }
   };
