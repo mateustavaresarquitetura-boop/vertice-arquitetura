@@ -250,7 +250,7 @@
   .reference-section-head{grid-template-columns:48px minmax(0,1fr);gap:14px}
   .reference-section-head>span{width:45px;height:45px}
   .reference-section-head>i{display:none}
-  .reference-section-head h2{font-size:clamp(29px,9vw,40px)}
+  .reference-section-head h2{font-size:clamp(24px,6.5vw,34px);min-width:0;overflow-wrap:anywhere;hyphens:auto}
   .reference-card{min-height:0;padding:24px}
   .reference-card h3{font-size:22px}
   .library-legal h2{font-size:clamp(37px,11vw,51px)}
